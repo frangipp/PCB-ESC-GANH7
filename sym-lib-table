@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "local") (type "KiCad") (uri "${KIPRJMOD}/libs/local.kicad_sym") (options "") (descr ""))
+	(lib (name "GRID") (type "KiCad") (uri "${KIPRJMOD}/libs/GRIDKicadLibrary/GRID.kicad_sym") (options "") (descr ""))
+)
