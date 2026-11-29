@@ -714,7 +714,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "PCB-ESC-H7_pcb.pdf",
+      "plot": "${PROJECTNAME}_pcb.pdf",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -858,7 +858,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Value"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -907,7 +907,7 @@
   "sheets": [
     [
       "bbdd0a42-7cdc-4036-9fe7-f9acd3c0b893",
-      "PCB-ESC-H7"
+      "PCB-ESC-GANH7"
     ],
     [
       "5a342c95-5a1a-4f9c-8d24-61e0affde081",

@@ -3877,10 +3877,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "1a91bf56-bd14-409c-813f-b98e3af17964")
 		(property "Reference" "R4"
 			(at 116.84 109.22 90)
@@ -3892,7 +3892,7 @@
 				)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "56k"
 			(at 116.84 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5157,7 +5157,7 @@
 				)
 			)
 		)
-		(property "Value" "LDL212PV33R"
+		(property "Value" "LDL212PVR"
 			(at 95.25 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5238,10 +5238,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "8339ada3-9e3f-40ed-863c-041fb8398521")
 		(property "Reference" "R3"
 			(at 113.03 105.41 90)
@@ -6086,7 +6086,7 @@
 				)
 			)
 		)
-		(property "Value" "65k"
+		(property "Value" "64k9"
 			(at 186.69 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
